@@ -38,3 +38,10 @@ video{width:100%;display:block;border-radius:12px;background:#0f2a1f;aspect-rati
 .back{margin-top:8px}
 .foot{background:var(--forest);color:#e6ebe3;padding:28px clamp(16px,4vw,48px);font-size:14px}.foot a{color:#f4d06f}.foot p{max-width:900px;margin:.3em 0}
 @media(max-width:560px){.brand span{display:none}.cta{padding:8px 12px;font-size:13px}.hero{min-height:52vh}}
+
+.overview{display:grid;grid-template-columns:minmax(240px,1fr) minmax(240px,1.1fr);gap:16px;align-items:center}
+.overview figure{margin:0}
+.overview .outline img{width:100%;height:auto;display:block;border-radius:12px;background:#f3efe6;aspect-ratio:4/3;object-fit:contain}
+.ov-media{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ov-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;background:#e7e2d6}
+@media(max-width:720px){.overview{grid-template-columns:1fr}}
